@@ -1,0 +1,3834 @@
+{
+  "script_id": "08fedaa9-f4f5-4f9e-8fae-dae814fb40c8",
+  "source_file": "Bar script.txt",
+  "source_sha256": "b535110f3206711c8483fa0fa8f5cdd3e2f39808d7ed14bb426fb9600f413c04",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "scene-facts-v1",
+  "temperature": 0.0,
+  "created_at": "2026-12-03T14:19:52.885349+00:00",
+  "extraction": {
+    "script_title": "BAR",
+    "language_mix": [
+      "Telugu",
+      "English"
+    ],
+    "genre": "Crime Drama",
+    "tone": "Gritty",
+    "protagonist_name": "Veeran",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "scene_heading": "EXT. VEERAN VEEDHI - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 1,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "DUSK",
+        "location_name": "VEERAN VEEDHI",
+        "characters": [
+          {
+            "name": "VEERAN",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": true,
+          "crowd_size_estimate": 20,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 6,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "AS WE TRACK DOWN FROM THE ARCH THAT SAYS \"వీరన్ వీధి(VEERAN VEEDHI-STREET)\" WE SEE A 55-YEAR OLD MAN"
+      },
+      {
+        "scene_number": 2,
+        "scene_heading": "INT. VEERAN KOTA - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 1,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "DUSK",
+        "location_name": "VEERAN KOTA",
+        "characters": [
+          {
+            "name": "ACHYUTHAM NAIDU",
+            "speaking_line_count": 2,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": true,
+          "crowd_size_estimate": 10,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 2,
+        "action_line_count": 15,
+        "dialogue_share_percent": 11.7,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "EPPUDU OSTHADU? INKA ENTHA SEPU PADUTHUNDI?"
+      },
+      {
+        "scene_number": 3,
+        "scene_heading": "EXT. CITY ROADS - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 1,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "DUSK",
+        "location_name": "CITY ROADS",
+        "characters": [
+          {
+            "name": "CHANDRA",
+            "speaking_line_count": 1,
+            "is_present": true
+          },
+          {
+            "name": "TIGER",
+            "speaking_line_count": 1,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 2,
+        "action_line_count": 10,
+        "dialogue_share_percent": 16.6,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "OCHESAM ANNA. EE OORU DAATI NALABAI NIMISHAALU TINNAGA POTHE, GODOWN."
+      },
+      {
+        "scene_number": 4,
+        "scene_heading": "EXT. STREET - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 2,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "DUSK",
+        "location_name": "STREET",
+        "characters": [
+          {
+            "name": "VEERAN",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": true,
+          "crowd_size_estimate": 15,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 20,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "VEERAN, WITH HIS RIGHT HAND LAID ON HIS DRIVER'S SEAT."
+      },
+      {
+        "scene_number": 5,
+        "scene_heading": "EXT. CITY ROADS - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 3,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "DUSK",
+        "location_name": "CITY ROADS",
+        "characters": [
+          {
+            "name": "CHANDRA",
+            "speaking_line_count": 1,
+            "is_present": true
+          },
+          {
+            "name": "TIGER",
+            "speaking_line_count": 0,
+            "is_present": true
+          },
+          {
+            "name": "MAN ON ROAD",
+            "speaking_line_count": 1,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": true,
+          "crowd_size_estimate": 10,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 2,
+        "action_line_count": 12,
+        "dialogue_share_percent": 14.2,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "ANNA.. NAAKU TELISINANTHA VARAKU IKKADA ELANTI SIGNAL LEDE. ENDUKU ILA AAPESARU?"
+      },
+      {
+        "scene_number": 6,
+        "scene_heading": "INT. VEERAN KOTA - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 3,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "DUSK",
+        "location_name": "VEERAN KOTA",
+        "characters": [
+          {
+            "name": "VEERAN",
+            "speaking_line_count": 2,
+            "is_present": true
+          },
+          {
+            "name": "ACHYUTHAM NAIDU",
+            "speaking_line_count": 2,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 4,
+        "action_line_count": 10,
+        "dialogue_share_percent": 28.5,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "PANIKATTUKONI ITU VACHARU. ENTI SANGATHI?"
+      },
+      {
+        "scene_number": 7,
+        "scene_heading": "EXT. CITY ROADS - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 4,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "DUSK",
+        "location_name": "CITY ROADS",
+        "characters": [
+          {
+            "name": "TIGER",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": true,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": true,
+          "crowd_size_estimate": 15,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 8,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "WE FOLLOW TIGER AS HE WALKS THROUGH THE CROWD TO REACH THE PLACE WHERE THE FIGHT IS HAPPENING."
+      },
+      {
+        "scene_number": 8,
+        "scene_heading": "EXT. STREET - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 4,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "DUSK",
+        "location_name": "STREET",
+        "characters": [
+          {
+            "name": "VEERAN",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": true,
+          "crowd_size_estimate": 10,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 5,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "VEERAN WALKS TOWARDS THE GUY WHO FELL INFRONT OF THE VEHICLE."
+      },
+      {
+        "scene_number": 9,
+        "scene_heading": "EXT. CITY ROADS - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 4,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "DUSK",
+        "location_name": "CITY ROADS",
+        "characters": [
+          {
+            "name": "TIGER",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": true,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": true,
+          "crowd_size_estimate": 10,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 8,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "Telugu",
+          "English"
+        ],
+        "evidence_excerpt": "THEIR REFLEXES ACT AND PUSH TIGER'S HANDS. THEY BULLY TIGER."
+      },
+      {
+        "scene_number": 10,
+        "scene_heading": "INT. VEERAN KOTA - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 4,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "DUSK",
+        "location_name": "VEERAN KOTA",
+        "characters": [
+          {
+            "name": "VEERAN",
+            "speaking_line_count": 1,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 1,
+        "action_line_count": 6,
+        "dialogue_share_percent": 14.2,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "RAAJU KE RAAJA THANTHRAM NERPISTHUNNAVA MUKHYAMANTRI?"
+      },
+      {
+        "scene_number": 11,
+        "scene_heading": "EXT. VEERAN VEEDHI - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 5,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "DUSK",
+        "location_name": "VEERAN VEEDHI",
+        "characters": [
+          {
+            "name": "ACHYUTHAM NAIDU",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": true,
+          "crowd_size_estimate": 10,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 3,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "Telugu",
+          "English"
+        ],
+        "evidence_excerpt": "WE REVEAL A CONVOY OF 7-10 SUV'S WAITING OUTSIDE THE STREET"
+      },
+      {
+        "scene_number": 12,
+        "scene_heading": "INT. VEERAN KOTA - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 5,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "DUSK",
+        "location_name": "VEERAN KOTA",
+        "characters": [
+          {
+            "name": "ACHYUTHAM NAIDU",
+            "speaking_line_count": 1,
+            "is_present": true
+          },
+          {
+            "name": "VEERAN",
+            "speaking_line_count": 1,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 2,
+        "action_line_count": 10,
+        "dialogue_share_percent": 16.6,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "CHUDU VEERAN, EE FIELD LO NEE AVASARAM NAAKU ENTHA UNDO"
+      },
+      {
+        "scene_number": 13,
+        "scene_heading": "EXT. CITY ROADS - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 6,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "DUSK",
+        "location_name": "CITY ROADS",
+        "characters": [
+          {
+            "name": "TIGER",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": true,
+          "crowd_size_estimate": 15,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 4,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "AS THE CROWD SLOWLY FORMS TOWARDS HIM, HE PUTS HIS HAND IN THE BACK AND TAKES OUT HIS GUN"
+      },
+      {
+        "scene_number": 14,
+        "scene_heading": "EXT. STREET - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 6,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "DUSK",
+        "location_name": "STREET",
+        "characters": [
+          {
+            "name": "VEERAN",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 4,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "THE PERSON LIFTS HIS VEHICLE AND WHILE LEAVING, HE BY-MISTAKELY SCRATCHES VEERAN'S VEHICLE"
+      },
+      {
+        "scene_number": 15,
+        "scene_heading": "EXT. CITY ROADS - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 6,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "DUSK",
+        "location_name": "CITY ROADS",
+        "characters": [
+          {
+            "name": "TIGER",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": true,
+          "crowd_size_estimate": 10,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 6,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "AFTER SEEING THE GUN BEING POINTED TO ONE GUY, THE OTHER PERSON TAKES HIS VEHICLE AND DRIVES AWAY."
+      },
+      {
+        "scene_number": 16,
+        "scene_heading": "EXT. STREET - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 6,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "DUSK",
+        "location_name": "STREET",
+        "characters": [
+          {
+            "name": "VEERAN",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 10,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "CLOSE UP: GUN MUZZLE. A BULLET SHOT."
+      },
+      {
+        "scene_number": 17,
+        "scene_heading": "EXT. CITY ROADS - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 6,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "DUSK",
+        "location_name": "CITY ROADS",
+        "characters": [
+          {
+            "name": "TIGER",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": true,
+          "crowd_size_estimate": 10,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 3,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "TIGER LOOKS AT EVERYONE AND THEY START THEIR VEHICLES."
+      },
+      {
+        "scene_number": 18,
+        "scene_heading": "EXT. STREET - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 7,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "DUSK",
+        "location_name": "RAJU BAR",
+        "characters": [
+          {
+            "name": "VEERAN",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 4,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "VEERAN GOES STRAIGHT AND HIS VEHICLES GO IN OTHER DIRECTION. VEERAN GOES TO A BAR."
+      },
+      {
+        "scene_number": 19,
+        "scene_heading": "EXT. BAR - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 7,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "NIGHT",
+        "location_name": "BAR",
+        "characters": [],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 6,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "WIDE ANGLE: VEERAN PARKS THE VEHICLE OUTSIDE AND GOES INSIDE."
+      },
+      {
+        "scene_number": 20,
+        "scene_heading": "INT. BAR - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 7,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "BAR",
+        "characters": [
+          {
+            "name": "VEERAN",
+            "speaking_line_count": 0,
+            "is_present": true
+          },
+          {
+            "name": "EMPLOYEE1",
+            "speaking_line_count": 6,
+            "is_present": true
+          },
+          {
+            "name": "EMPLOYEE2",
+            "speaking_line_count": 5,
+            "is_present": true
+          },
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": true,
+          "crowd_size_estimate": 10,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 11,
+        "action_line_count": 22,
+        "dialogue_share_percent": 33.3,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "AREY, VEERAN VAALLA AAVIDA CHANIPOYI IVALTITHO 1 YEAR AVUTHONDI ANUKUNTA?"
+      },
+      {
+        "scene_number": 21,
+        "scene_heading": "INT. ARAVIND'S HOUSE - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 9,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "DUSK",
+        "location_name": "ARAVIND'S HOUSE",
+        "characters": [
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 3,
+            "is_present": true
+          },
+          {
+            "name": "GEETHA",
+            "speaking_line_count": 1,
+            "is_present": false
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 4,
+        "action_line_count": 5,
+        "dialogue_share_percent": 44.4,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "HELLO? HELLO? TIME KI OSTHAV KADA?"
+      },
+      {
+        "scene_number": 22,
+        "scene_heading": "EXT. ROADS - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 10,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "DUSK",
+        "location_name": "ROADS",
+        "characters": [
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 5,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "HE TAKES HIS VEHICLE OUT AND STARTS DRIVING."
+      },
+      {
+        "scene_number": 23,
+        "scene_heading": "EXT. OFFICE STREET - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 10,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "DUSK",
+        "location_name": "OFFICE STREET",
+        "characters": [
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 4,
+            "is_present": true
+          },
+          {
+            "name": "GEETHA",
+            "speaking_line_count": 4,
+            "is_present": false
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 8,
+        "action_line_count": 3,
+        "dialogue_share_percent": 72.7,
+        "language_mix": [
+          "Telugu",
+          "English"
+        ],
+        "evidence_excerpt": "ENDUKU ANNI SARLU CALL CHESTHUNNAV?"
+      },
+      {
+        "scene_number": 24,
+        "scene_heading": "INT. BAR - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 11,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "BAR",
+        "characters": [
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 1,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": true,
+          "crowd_size_estimate": 10,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 1,
+        "action_line_count": 6,
+        "dialogue_share_percent": 14.2,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "HELLO? NENU IKKADE RAJU BAR LO UNNA."
+      },
+      {
+        "scene_number": 25,
+        "scene_heading": "INT. KITCHEN - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 12,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "BAR KITCHEN",
+        "characters": [
+          {
+            "name": "EMPLOYEE2",
+            "speaking_line_count": 1,
+            "is_present": true
+          },
+          {
+            "name": "EMPLOYEE1",
+            "speaking_line_count": 1,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 2,
+        "action_line_count": 5,
+        "dialogue_share_percent": 28.5,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "FIRST FLOOR, CABIN 1 LO 2 BEER LU. BILL ADD CHEYY."
+      },
+      {
+        "scene_number": 26,
+        "scene_heading": "INT. FIRST FLOOR GOON'S CABIN",
+        "screenplay_page_start": null,
+        "source_page_start": 12,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "FIRST FLOOR CABIN",
+        "characters": [],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 3,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "THE WAITER PUTS THE TRAY ON THE TABLE AND LEAVES CLOSING THE CURTAIN."
+      },
+      {
+        "scene_number": 27,
+        "scene_heading": "EXT. ADI HOUSE - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 12,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "DUSK",
+        "location_name": "ADI HOUSE",
+        "characters": [
+          {
+            "name": "ADITYA",
+            "speaking_line_count": 5,
+            "is_present": true
+          },
+          {
+            "name": "GOON2",
+            "speaking_line_count": 2,
+            "is_present": true
+          },
+          {
+            "name": "GOON1",
+            "speaking_line_count": 2,
+            "is_present": true
+          },
+          {
+            "name": "VIJAY",
+            "speaking_line_count": 2,
+            "is_present": false
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 11,
+        "action_line_count": 14,
+        "dialogue_share_percent": 44.0,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "NAMASTE ANNA."
+      },
+      {
+        "scene_number": 28,
+        "scene_heading": "EXT. STREET - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 14,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "DUSK",
+        "location_name": "STREET",
+        "characters": [],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 3,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "THE GOONS JOIN THE CONVOY. THE MONTAGES OF VEERAN KILLING IS SHOWN WITH INTERCUTS."
+      },
+      {
+        "scene_number": 29,
+        "scene_heading": "INT. ADI'S HOUSE - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 14,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "DUSK",
+        "location_name": "ADI'S HOUSE",
+        "characters": [
+          {
+            "name": "VIJAY",
+            "speaking_line_count": 1,
+            "is_present": false
+          },
+          {
+            "name": "ADI",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": true,
+          "emotional_beat_description": "Vijay is fierce and threatens Adi over the phone.",
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 1,
+        "action_line_count": 5,
+        "dialogue_share_percent": 16.6,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "EE RATRI EDI EMAINA SARE. AHH VEERAN CHACHI NA SARE."
+      },
+      {
+        "scene_number": 30,
+        "scene_heading": "EXT. STREET - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 14,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "DUSK",
+        "location_name": "STREET",
+        "characters": [
+          {
+            "name": "GOON2",
+            "speaking_line_count": 3,
+            "is_present": true
+          },
+          {
+            "name": "GOON1",
+            "speaking_line_count": 3,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 6,
+        "action_line_count": 8,
+        "dialogue_share_percent": 42.8,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "ANNA VELLELOPU VELLAGALTHAMA?"
+      },
+      {
+        "scene_number": 31,
+        "scene_heading": "EXT. BAR - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 15,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "NIGHT",
+        "location_name": "BAR",
+        "characters": [],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": true
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 7,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "AS THE DARK CLOUDS COVER THE CLEAR SKY AND THE SUN, THE DARKNESS TAKES OVER SLOWLY. DRIZZLES POUR AND IT TURNS HEAVY."
+      },
+      {
+        "scene_number": 32,
+        "scene_heading": "INT. BAR - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 15,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "BAR",
+        "characters": [
+          {
+            "name": "HEMANTH",
+            "speaking_line_count": 3,
+            "is_present": true
+          },
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 6,
+            "is_present": true
+          },
+          {
+            "name": "VEERAN",
+            "speaking_line_count": 1,
+            "is_present": true
+          },
+          {
+            "name": "EMPLOYEE1",
+            "speaking_line_count": 4,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": true,
+          "crowd_size_estimate": 10,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 14,
+        "action_line_count": 25,
+        "dialogue_share_percent": 35.8,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "EMAINDI RA? PICHI VAADILA BEHAVE CHEYYAKU."
+      },
+      {
+        "scene_number": 33,
+        "scene_heading": "INT. GROUND FLOOR WASHROOM - NIGHT",
+        "screenplay_page_start": null,
+        "source_page_start": 17,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "WASHROOM",
+        "characters": [
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 0,
+            "is_present": true
+          },
+          {
+            "name": "VEERAN",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": true,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 4,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "AS ARAVIND WALKS INTO THE WASHROOM AND UNZIPS, A SHADOWY FIGURE APPEARS BESIDE HIM. VEERAN."
+      },
+      {
+        "scene_number": 34,
+        "scene_heading": "INT. BAR COUNTER - NIGHT",
+        "screenplay_page_start": null,
+        "source_page_start": 17,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "BAR COUNTER",
+        "characters": [
+          {
+            "name": "HEMANTH",
+            "speaking_line_count": 1,
+            "is_present": true
+          },
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 1,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 2,
+        "action_line_count": 6,
+        "dialogue_share_percent": 25.0,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "EMAINDI EEDIKI?"
+      },
+      {
+        "scene_number": 35,
+        "scene_heading": "INT. FIRST FLOOR WASHROOM - NIGHT",
+        "screenplay_page_start": null,
+        "source_page_start": 18,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "FIRST FLOOR WASHROOM",
+        "characters": [
+          {
+            "name": "HEMANTH",
+            "speaking_line_count": 5,
+            "is_present": true
+          },
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 1,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": true,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": true,
+          "rain": false
+        },
+        "dialogue_line_count": 6,
+        "action_line_count": 12,
+        "dialogue_share_percent": 33.3,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "RAAMUDU RAAJU AYINA, RAAVANUDU RAAJU AYINA, NAAKU EM DIGULU ANTA."
+      },
+      {
+        "scene_number": 36,
+        "scene_heading": "INT. FIRST FLOOR GOON'S CABIN - NIGHT",
+        "screenplay_page_start": null,
+        "source_page_start": 19,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "FIRST FLOOR CABIN",
+        "characters": [
+          {
+            "name": "GOON1",
+            "speaking_line_count": 2,
+            "is_present": true
+          },
+          {
+            "name": "HEMANTH",
+            "speaking_line_count": 1,
+            "is_present": true
+          },
+          {
+            "name": "GOON2",
+            "speaking_line_count": 1,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": true,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": true,
+          "vehicles": false,
+          "animals": false,
+          "water": true,
+          "rain": false
+        },
+        "dialogue_line_count": 4,
+        "action_line_count": 14,
+        "dialogue_share_percent": 22.2,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "REY, EVADRA NUVVU? NAA MEEDA NEELU ESTHUNNAV?"
+      },
+      {
+        "scene_number": 37,
+        "scene_heading": "EXT. ROADSIDE DHABA - NIGHT",
+        "screenplay_page_start": null,
+        "source_page_start": 22,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "NIGHT",
+        "location_name": "DHABA",
+        "characters": [
+          {
+            "name": "DHABA OWNER",
+            "speaking_line_count": 8,
+            "is_present": true
+          },
+          {
+            "name": "DRIVER",
+            "speaking_line_count": 6,
+            "is_present": true
+          },
+          {
+            "name": "TIGER",
+            "speaking_line_count": 7,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": true,
+          "crowd_size_estimate": 10,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": true
+        },
+        "dialogue_line_count": 21,
+        "action_line_count": 30,
+        "dialogue_share_percent": 41.1,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "ENTRA INTHA LATE?"
+      },
+      {
+        "scene_number": 38,
+        "scene_heading": "INT. GROUND FLOOR - NIGHT",
+        "screenplay_page_start": null,
+        "source_page_start": 26,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "BAR GROUND FLOOR",
+        "characters": [
+          {
+            "name": "VEERAN",
+            "speaking_line_count": 0,
+            "is_present": true
+          },
+          {
+            "name": "VIJAY",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 8,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "VEERAN LIFTS HIS HAND TO LET THE WAITERS/BARTENDERS KNOW THAT HE NEEDS ANOTHER BOTTLE"
+      },
+      {
+        "scene_number": 39,
+        "scene_heading": "INT. FIRST FLOOR CABIN 2",
+        "screenplay_page_start": null,
+        "source_page_start": 26,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "FIRST FLOOR CABIN",
+        "characters": [
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 1,
+            "is_present": true
+          },
+          {
+            "name": "HEMANTH",
+            "speaking_line_count": 3,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 4,
+        "action_line_count": 7,
+        "dialogue_share_percent": 36.3,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "EYY.. IPPUDU ELLI PETTETAPPUDU VAADU OCHI CHUSTHE APPUDU ENTI PARISTHITHI?"
+      },
+      {
+        "scene_number": 40,
+        "scene_heading": "INT. GROUND FLOOR",
+        "screenplay_page_start": null,
+        "source_page_start": 27,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "BAR GROUND FLOOR",
+        "characters": [
+          {
+            "name": "VIJAY",
+            "speaking_line_count": 0,
+            "is_present": true
+          },
+          {
+            "name": "VEERAN",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 3,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "BARTENDER VIJAY IS WALKING TOWARDS VEERAN."
+      },
+      {
+        "scene_number": 41,
+        "scene_heading": "INT. FIRST FLOOR GOON'S CABIN",
+        "screenplay_page_start": null,
+        "source_page_start": 27,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "FIRST FLOOR CABIN",
+        "characters": [
+          {
+            "name": "HEMANTH",
+            "speaking_line_count": 0,
+            "is_present": true
+          },
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": true,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 4,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "THE CURTAINS OF THE CABIN IN WHICH HEMANTH AND ARAVIND ARE THERE, SLIDE OPEN AND THE LIGHTS GO OFF."
+      },
+      {
+        "scene_number": 42,
+        "scene_heading": "EXT. ROADS",
+        "screenplay_page_start": null,
+        "source_page_start": 27,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "NIGHT",
+        "location_name": "ROADS",
+        "characters": [
+          {
+            "name": "TIGER",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": true
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 2,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "TIGER IS APPROACHING CLOSE TO THE BAR."
+      },
+      {
+        "scene_number": 43,
+        "scene_heading": "INT. GROUND FLOOR",
+        "screenplay_page_start": null,
+        "source_page_start": 27,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "BAR GROUND FLOOR",
+        "characters": [
+          {
+            "name": "VIJAY",
+            "speaking_line_count": 0,
+            "is_present": true
+          },
+          {
+            "name": "VEERAN",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": true,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": true,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 4,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "A FIGHT IGNITES BETWEEN VIJAY AND VEERAN AS VEERAN HITS VIJAY ON HIS ABDOMEN"
+      },
+      {
+        "scene_number": 44,
+        "scene_heading": "INT. FIRST FLOOR GOON'S CABIN",
+        "screenplay_page_start": null,
+        "source_page_start": 28,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "FIRST FLOOR CABIN",
+        "characters": [
+          {
+            "name": "HEMANTH",
+            "speaking_line_count": 0,
+            "is_present": true
+          },
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 0,
+            "is_present": true
+          },
+          {
+            "name": "RUDRA",
+            "speaking_line_count": 2,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 2,
+        "action_line_count": 12,
+        "dialogue_share_percent": 14.2,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "MEEREVARO NAAKU TELIDU, KAANI MARYADAGA NAAKU AHH GUN ICHEYANDI."
+      },
+      {
+        "scene_number": 45,
+        "scene_heading": "INT. GROUND FLOOR",
+        "screenplay_page_start": null,
+        "source_page_start": 28,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "BAR GROUND FLOOR",
+        "characters": [
+          {
+            "name": "VEERAN",
+            "speaking_line_count": 1,
+            "is_present": true
+          },
+          {
+            "name": "VIJAY",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": true,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": true,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 1,
+        "action_line_count": 5,
+        "dialogue_share_percent": 16.6,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "EVADRA NUVVU?"
+      },
+      {
+        "scene_number": 46,
+        "scene_heading": "INT. FIRST FLOOR GOON'S CABIN",
+        "screenplay_page_start": null,
+        "source_page_start": 29,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "FIRST FLOOR CABIN",
+        "characters": [
+          {
+            "name": "GOON1",
+            "speaking_line_count": 0,
+            "is_present": true
+          },
+          {
+            "name": "GOON2",
+            "speaking_line_count": 0,
+            "is_present": true
+          },
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 0,
+            "is_present": true
+          },
+          {
+            "name": "HEMANTH",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": true,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 8,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "GOON1 WAKES UP AND ALERTS GOON2. THEY BOTH WAKE UP. THEY OPEN THE WINDOWS AND CLIMBS DOWN THE LADDER."
+      },
+      {
+        "scene_number": 47,
+        "scene_heading": "EXT. ROADS",
+        "screenplay_page_start": null,
+        "source_page_start": 29,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "NIGHT",
+        "location_name": "ROADS",
+        "characters": [
+          {
+            "name": "TIGER",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": true
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 2,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "TIGER ALMOST APPROACHES THE BAR."
+      },
+      {
+        "scene_number": 48,
+        "scene_heading": "INT. FIRST FLOOR STEPS",
+        "screenplay_page_start": null,
+        "source_page_start": 29,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "STAIRCASE",
+        "characters": [
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 4,
+            "is_present": true
+          },
+          {
+            "name": "HEMANTH",
+            "speaking_line_count": 4,
+            "is_present": true
+          },
+          {
+            "name": "VIJAY",
+            "speaking_line_count": 0,
+            "is_present": true
+          },
+          {
+            "name": "VEERAN",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": true,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": true,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 8,
+        "action_line_count": 13,
+        "dialogue_share_percent": 38.0,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "ENTRA AKKADE AAGIPOYAV."
+      },
+      {
+        "scene_number": 49,
+        "scene_heading": "INT. FIRST FLOOR GOON'S CABIN",
+        "screenplay_page_start": null,
+        "source_page_start": 30,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "FIRST FLOOR CABIN",
+        "characters": [
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 0,
+            "is_present": true
+          },
+          {
+            "name": "HEMANTH",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 3,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "ARAVIND WALKS INSIDE SERIOUSLY AND TRIES TO LIFTS THE MAN."
+      },
+      {
+        "scene_number": 50,
+        "scene_heading": "INT. GROUND FLOOR",
+        "screenplay_page_start": null,
+        "source_page_start": 30,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "BAR GROUND FLOOR",
+        "characters": [
+          {
+            "name": "VIJAY",
+            "speaking_line_count": 0,
+            "is_present": true
+          },
+          {
+            "name": "VEERAN",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 5,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "WOUNDED VIJAY WAKES UP TIREDLY. HE GOES TO VEERAN'S BODY LIMPING."
+      },
+      {
+        "scene_number": 51,
+        "scene_heading": "EXT. VEERAN KOTA - NIGHT",
+        "screenplay_page_start": null,
+        "source_page_start": 30,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "NIGHT",
+        "location_name": "VEERAN KOTA",
+        "characters": [],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 2,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "BIRD-EYE VIEW: A GROUP OF CARS COME OUT OF VEERAN'S HOUSE FILLED WITH GOONS."
+      },
+      {
+        "scene_number": 52,
+        "scene_heading": "INT. FIRST FLOOR GOON'S CABIN",
+        "screenplay_page_start": null,
+        "source_page_start": 30,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "FIRST FLOOR CABIN",
+        "characters": [
+          {
+            "name": "VIJAY",
+            "speaking_line_count": 2,
+            "is_present": true
+          },
+          {
+            "name": "HEMANTH",
+            "speaking_line_count": 1,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 3,
+        "action_line_count": 5,
+        "dialogue_share_percent": 37.5,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "EVARU MEERU? MEEKU DEENIKI SAMBANDHAM ENTI?"
+      },
+      {
+        "scene_number": 53,
+        "scene_heading": "INT. GROUND FLOOR",
+        "screenplay_page_start": null,
+        "source_page_start": 31,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "BAR GROUND FLOOR",
+        "characters": [
+          {
+            "name": "VIJAY",
+            "speaking_line_count": 0,
+            "is_present": true
+          },
+          {
+            "name": "RAKESH",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 3,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "VIJAY PASSES VEERAN AND GOES FRONT AND HELPS HEMANTH AND ARAVIND BRING THE BODY TOWARDS THE KITCHEN."
+      },
+      {
+        "scene_number": 54,
+        "scene_heading": "INT. KITCHEN",
+        "screenplay_page_start": null,
+        "source_page_start": 31,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "BAR KITCHEN",
+        "characters": [
+          {
+            "name": "RAKESH",
+            "speaking_line_count": 5,
+            "is_present": true
+          },
+          {
+            "name": "VIJAY",
+            "speaking_line_count": 5,
+            "is_present": true
+          },
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 1,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": true,
+          "rain": false
+        },
+        "dialogue_line_count": 11,
+        "action_line_count": 14,
+        "dialogue_share_percent": 44.0,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "REY EMAINDI RAA?"
+      },
+      {
+        "scene_number": 55,
+        "scene_heading": "EXT. ROADS",
+        "screenplay_page_start": null,
+        "source_page_start": 32,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "NIGHT",
+        "location_name": "ROADS",
+        "characters": [],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": true,
+          "crowd_size_estimate": 50,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 3,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "AS THE POOJA CEREMONY IS FINISHED, THE \"OOREGIMPU\" BEGINS BY FIRING CRACKERS."
+      },
+      {
+        "scene_number": 56,
+        "scene_heading": "EXT. BAR",
+        "screenplay_page_start": null,
+        "source_page_start": 32,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "NIGHT",
+        "location_name": "BAR",
+        "characters": [
+          {
+            "name": "TIGER",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 4,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "THE VAN STOPS AND TIGER GETS OFF THE VAN."
+      },
+      {
+        "scene_number": 57,
+        "scene_heading": "INT. GROUND FLOOR",
+        "screenplay_page_start": null,
+        "source_page_start": 32,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "BAR GROUND FLOOR",
+        "characters": [
+          {
+            "name": "VEERAN",
+            "speaking_line_count": 0,
+            "is_present": true
+          },
+          {
+            "name": "HEMANTH",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 7,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "VEERAN SLOWLY WAKES UP AND TAKES SUPPORT OF THE STAIRCASE."
+      },
+      {
+        "scene_number": 58,
+        "scene_heading": "INT. GROUND FLOOR",
+        "screenplay_page_start": null,
+        "source_page_start": 33,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "BAR GROUND FLOOR",
+        "characters": [
+          {
+            "name": "VEERAN",
+            "speaking_line_count": 0,
+            "is_present": true
+          },
+          {
+            "name": "TIGER",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": true,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": true,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 8,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "SUDDENLY THE DOORS OPEN AND TIGER WALKS INSIDE. VEERAN IS ALERTED."
+      },
+      {
+        "scene_number": 59,
+        "scene_heading": "INT. KITCHEN",
+        "screenplay_page_start": null,
+        "source_page_start": 33,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "BAR KITCHEN",
+        "characters": [
+          {
+            "name": "HEMANTH",
+            "speaking_line_count": 1,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 1,
+        "action_line_count": 5,
+        "dialogue_share_percent": 16.6,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "BAYATA.. BAYATA EVARO.."
+      },
+      {
+        "scene_number": 60,
+        "scene_heading": "INT. FIRST FLOOR",
+        "screenplay_page_start": null,
+        "source_page_start": 34,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "BAR FIRST FLOOR",
+        "characters": [
+          {
+            "name": "TIGER",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 5,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "TIGER WALKS AND HOLDS THE CORRIDOR WALL. HE REMOVES HIS SHIRT AND THROWS IT ON THE GROUND FLOOR."
+      },
+      {
+        "scene_number": 61,
+        "scene_heading": "INT. CM GUEST HOUSE - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 35,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "DUSK",
+        "location_name": "CM GUEST HOUSE",
+        "characters": [
+          {
+            "name": "RUDRA",
+            "speaking_line_count": 11,
+            "is_present": true
+          },
+          {
+            "name": "ACHYUTHAM NAIDU",
+            "speaking_line_count": 10,
+            "is_present": true
+          },
+          {
+            "name": "SUB-ORDINATE1",
+            "speaking_line_count": 1,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 22,
+        "action_line_count": 30,
+        "dialogue_share_percent": 42.3,
+        "language_mix": [
+          "Telugu",
+          "English"
+        ],
+        "evidence_excerpt": "RUDRA. ENTI RUDRA? ANYTHING URGENT?"
+      },
+      {
+        "scene_number": 62,
+        "scene_heading": "EXT. BAR - EVENING",
+        "screenplay_page_start": null,
+        "source_page_start": 39,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "DUSK",
+        "location_name": "BAR",
+        "characters": [
+          {
+            "name": "RUDRA",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 4,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "THE CAMERA GOES BACK FROM BAR DOORS TO REVEAL RUDRA WAITING TO GO INSIDE THE BAR IN HIS UNDERCOVER ATTIRE."
+      },
+      {
+        "scene_number": 63,
+        "scene_heading": "INT. GROUND FLOOR - NIGHT",
+        "screenplay_page_start": null,
+        "source_page_start": 39,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "BAR GROUND FLOOR",
+        "characters": [
+          {
+            "name": "VEERAN",
+            "speaking_line_count": 0,
+            "is_present": true
+          },
+          {
+            "name": "TIGER",
+            "speaking_line_count": 0,
+            "is_present": true
+          },
+          {
+            "name": "HENCHMAN1",
+            "speaking_line_count": 1,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": true,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": true,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 1,
+        "action_line_count": 12,
+        "dialogue_share_percent": 7.6,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "AAGANDI. KONTHAMANDI BAYATE UNDI CHUSTHU UNDANDI."
+      },
+      {
+        "scene_number": 64,
+        "scene_heading": "INT. KITCHEN - NIGHT",
+        "screenplay_page_start": null,
+        "source_page_start": 40,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "BAR KITCHEN",
+        "characters": [
+          {
+            "name": "RUDRA",
+            "speaking_line_count": 2,
+            "is_present": true
+          },
+          {
+            "name": "HEMANTH",
+            "speaking_line_count": 2,
+            "is_present": true
+          },
+          {
+            "name": "VIJAY",
+            "speaking_line_count": 1,
+            "is_present": true
+          },
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 1,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": true,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": true,
+          "rain": false
+        },
+        "dialogue_line_count": 6,
+        "action_line_count": 23,
+        "dialogue_share_percent": 20.6,
+        "language_mix": [
+          "Telugu",
+          "English"
+        ],
+        "evidence_excerpt": "SIR, SORRY SIR. MAAKEM SAMBANDHAM LEDU SIR."
+      },
+      {
+        "scene_number": 65,
+        "scene_heading": "EXT. BAR BACK DOOR - NIGHT",
+        "screenplay_page_start": null,
+        "source_page_start": 44,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "NIGHT",
+        "location_name": "BAR BACK DOOR",
+        "characters": [
+          {
+            "name": "VIJAY",
+            "speaking_line_count": 3,
+            "is_present": true
+          },
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 2,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 5,
+        "action_line_count": 10,
+        "dialogue_share_percent": 33.3,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "ENTHA MANDI UNNARU? OKA 6 UNTARU."
+      },
+      {
+        "scene_number": 66,
+        "scene_heading": "EXT. EMPTY ROADS - NIGHT",
+        "screenplay_page_start": null,
+        "source_page_start": 44,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "NIGHT",
+        "location_name": "EMPTY ROADS",
+        "characters": [
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 3,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "ARAVIND IS DRIVING AND VIJAY IS SITTING BEHIND. THEY ARE FOLLOWED BY A CAR OF 8 GOONS."
+      },
+      {
+        "scene_number": 67,
+        "scene_heading": "EXT. EMPTY STREET - NIGHT",
+        "screenplay_page_start": null,
+        "source_page_start": 45,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "NIGHT",
+        "location_name": "EMPTY STREET",
+        "characters": [
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 6,
+            "is_present": true
+          },
+          {
+            "name": "VIJAY",
+            "speaking_line_count": 3,
+            "is_present": true
+          },
+          {
+            "name": "GEETHA",
+            "speaking_line_count": 6,
+            "is_present": false
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 15,
+        "action_line_count": 15,
+        "dialogue_share_percent": 50.0,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "KONCHAM LO TAPPINCHUKUNNAM."
+      },
+      {
+        "scene_number": 68,
+        "scene_heading": "INT. BAR FRONT DOOR - NIGHT",
+        "screenplay_page_start": null,
+        "source_page_start": 49,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "BAR FRONT DOOR",
+        "characters": [
+          {
+            "name": "GEETHA",
+            "speaking_line_count": 1,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 1,
+        "action_line_count": 2,
+        "dialogue_share_percent": 33.3,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "LEDU ARAVIND, IVALA NINNU KALISAKE NENU INTIKI VELTHANU."
+      },
+      {
+        "scene_number": 69,
+        "scene_heading": "INT. GROUND FLOOR - NIGHT",
+        "screenplay_page_start": null,
+        "source_page_start": 49,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "BAR GROUND FLOOR",
+        "characters": [
+          {
+            "name": "TIGER",
+            "speaking_line_count": 1,
+            "is_present": true
+          },
+          {
+            "name": "VEERAN",
+            "speaking_line_count": 0,
+            "is_present": true
+          },
+          {
+            "name": "GEETHA",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 1,
+        "action_line_count": 8,
+        "dialogue_share_percent": 11.1,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "VEERAN.. RAJU.. INKA ENTHA SEPU. LE, LE ,LE..."
+      },
+      {
+        "scene_number": 70,
+        "scene_heading": "EXT. EMPTY ROADS - NIGHT",
+        "screenplay_page_start": null,
+        "source_page_start": 50,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "NIGHT",
+        "location_name": "EMPTY ROADS",
+        "characters": [
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 0,
+            "is_present": true
+          },
+          {
+            "name": "VIJAY",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 3,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "VIJAY AND ARAVIND ARE DRIVING BACK TO THE BAR TO SAVE GEETHA."
+      },
+      {
+        "scene_number": 71,
+        "scene_heading": "INT. KITCHEN - NIGHT",
+        "screenplay_page_start": null,
+        "source_page_start": 50,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "BAR KITCHEN",
+        "characters": [
+          {
+            "name": "RUDRA",
+            "speaking_line_count": 0,
+            "is_present": true
+          },
+          {
+            "name": "HEMANTH",
+            "speaking_line_count": 2,
+            "is_present": true
+          },
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 1,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 3,
+        "action_line_count": 10,
+        "dialogue_share_percent": 23.0,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "SHITT!! EE AMMAYI EVARU?"
+      },
+      {
+        "scene_number": 72,
+        "scene_heading": "EXT. EMPTY ROADS",
+        "screenplay_page_start": null,
+        "source_page_start": 52,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "NIGHT",
+        "location_name": "EMPTY ROADS",
+        "characters": [
+          {
+            "name": "VIJAY",
+            "speaking_line_count": 2,
+            "is_present": true
+          },
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 2,
+        "action_line_count": 7,
+        "dialogue_share_percent": 22.2,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "VALLU MANALNI CHUSESARU. MANA VENAKE OSTHUNNARU."
+      },
+      {
+        "scene_number": 73,
+        "scene_heading": "INT. GROUND FLOOR - NIGHT",
+        "screenplay_page_start": null,
+        "source_page_start": 53,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "BAR GROUND FLOOR",
+        "characters": [
+          {
+            "name": "RUDRA",
+            "speaking_line_count": 1,
+            "is_present": true
+          },
+          {
+            "name": "HEMANTH",
+            "speaking_line_count": 0,
+            "is_present": true
+          },
+          {
+            "name": "TIGER",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": true,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": true,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 1,
+        "action_line_count": 9,
+        "dialogue_share_percent": 10.0,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "HEMANTH. AAGU."
+      },
+      {
+        "scene_number": 74,
+        "scene_heading": "INT. KITCHEN - NIGHT",
+        "screenplay_page_start": null,
+        "source_page_start": 56,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "BAR KITCHEN",
+        "characters": [
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 5,
+            "is_present": true
+          },
+          {
+            "name": "HEMANTH",
+            "speaking_line_count": 2,
+            "is_present": true
+          },
+          {
+            "name": "VIJAY",
+            "speaking_line_count": 3,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 10,
+        "action_line_count": 12,
+        "dialogue_share_percent": 45.4,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "GEETHA IKKADA EKKUVA SEPU UNDATAM MANCHIDI KAADU."
+      },
+      {
+        "scene_number": 75,
+        "scene_heading": "EXT. BAR",
+        "screenplay_page_start": null,
+        "source_page_start": 57,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "NIGHT",
+        "location_name": "BAR",
+        "characters": [
+          {
+            "name": "TIGER",
+            "speaking_line_count": 0,
+            "is_present": true
+          },
+          {
+            "name": "DRIVER",
+            "speaking_line_count": 0,
+            "is_present": true
+          },
+          {
+            "name": "HEMANTH",
+            "speaking_line_count": 0,
+            "is_present": true
+          },
+          {
+            "name": "VEERAN",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 6,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "TIGER WAKES UP THE DRIVER WHO BROUGHT HIM HERE."
+      },
+      {
+        "scene_number": 76,
+        "scene_heading": "INT. FIRST FLOOR GOON'S CABIN - NIGHT",
+        "screenplay_page_start": null,
+        "source_page_start": 59,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "FIRST FLOOR CABIN",
+        "characters": [
+          {
+            "name": "VIJAY",
+            "speaking_line_count": 1,
+            "is_present": true
+          },
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 2,
+            "is_present": true
+          },
+          {
+            "name": "RUDRA",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": true,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": true,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 3,
+        "action_line_count": 18,
+        "dialogue_share_percent": 14.2,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "NANNU CHAALA TAKKUVA ANCHANA VESAV."
+      },
+      {
+        "scene_number": 77,
+        "scene_heading": "INT. FIRST FLOOR CABIN 2 - NIGHT",
+        "screenplay_page_start": null,
+        "source_page_start": 61,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "NIGHT",
+        "location_name": "FIRST FLOOR CABIN",
+        "characters": [
+          {
+            "name": "GEETHA",
+            "speaking_line_count": 3,
+            "is_present": true
+          },
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 3,
+            "is_present": true
+          },
+          {
+            "name": "VIJAY",
+            "speaking_line_count": 1,
+            "is_present": true
+          },
+          {
+            "name": "HEMANTH",
+            "speaking_line_count": 2,
+            "is_present": true
+          },
+          {
+            "name": "RUDRA",
+            "speaking_line_count": 1,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": true,
+          "emotional_beat_description": "Geetha expresses her fear and guilt to Aravind.",
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 10,
+        "action_line_count": 15,
+        "dialogue_share_percent": 40.0,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "NENU ALA MATLADAKUNDA UNDI UNTE, NEEKU EE PARISTHITHI OCHEDI KAADU EMO."
+      },
+      {
+        "scene_number": 78,
+        "scene_heading": "EXT. BAR FRONT DOOR - NIGHT",
+        "screenplay_page_start": null,
+        "source_page_start": 63,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "NIGHT",
+        "location_name": "BAR FRONT DOOR",
+        "characters": [
+          {
+            "name": "RUDRA",
+            "speaking_line_count": 1,
+            "is_present": true
+          },
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 1,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 2,
+        "action_line_count": 3,
+        "dialogue_share_percent": 40.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "LET'S GO."
+      },
+      {
+        "scene_number": 79,
+        "scene_heading": "EXT. ROAD TO PROCESSION - NIGHT",
+        "screenplay_page_start": null,
+        "source_page_start": 63,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "NIGHT",
+        "location_name": "ROAD TO PROCESSION",
+        "characters": [],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": true,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 3,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "RUDRA IS GUIDING ARAVIND WITH THE LOCATION AND ARAVIND IS DRIVING."
+      },
+      {
+        "scene_number": 80,
+        "scene_heading": "EXT. PROCESSION - NIGHT",
+        "screenplay_page_start": null,
+        "source_page_start": 63,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "NIGHT",
+        "location_name": "PROCESSION",
+        "characters": [
+          {
+            "name": "TIGER",
+            "speaking_line_count": 3,
+            "is_present": true
+          },
+          {
+            "name": "RUDRA",
+            "speaking_line_count": 1,
+            "is_present": true
+          },
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 1,
+            "is_present": true
+          },
+          {
+            "name": "VEERAN",
+            "speaking_line_count": 1,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": true,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": true,
+          "crowd_size_estimate": 100,
+          "vfx": false,
+          "stunts": true,
+          "vehicles": false,
+          "animals": false,
+          "water": true,
+          "rain": false
+        },
+        "dialogue_line_count": 6,
+        "action_line_count": 25,
+        "dialogue_share_percent": 19.3,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "EESARI ANNA TEESUKELLI IVVANDI. NENU VEERAN NI TEESUKONI DIRECT GA CM CABIN KI OCHESTHA."
+      },
+      {
+        "scene_number": 81,
+        "scene_heading": "EXT. CM OFFICE - NIGHT",
+        "screenplay_page_start": null,
+        "source_page_start": 64,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "NIGHT",
+        "location_name": "CM OFFICE",
+        "characters": [
+          {
+            "name": "VEERAN",
+            "speaking_line_count": 1,
+            "is_present": true
+          },
+          {
+            "name": "ACHYUTHAM NAIDU",
+            "speaking_line_count": 1,
+            "is_present": true
+          },
+          {
+            "name": "RUDRA",
+            "speaking_line_count": 1,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": true,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": true,
+          "crowd_size_estimate": 50,
+          "vfx": false,
+          "stunts": true,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 3,
+        "action_line_count": 12,
+        "dialogue_share_percent": 20.0,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "NAA GUN EKKADA? NINNE. NAA GUN EKKADA?"
+      },
+      {
+        "scene_number": 82,
+        "scene_heading": "INT. HALL - DAY",
+        "screenplay_page_start": null,
+        "source_page_start": 65,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "DAY",
+        "location_name": "HALL",
+        "characters": [
+          {
+            "name": "ACHYUTHAM NAIDU",
+            "speaking_line_count": 1,
+            "is_present": true
+          },
+          {
+            "name": "PRESS",
+            "speaking_line_count": 1,
+            "is_present": true
+          },
+          {
+            "name": "RUDRA",
+            "speaking_line_count": 3,
+            "is_present": true
+          },
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 2,
+            "is_present": true
+          },
+          {
+            "name": "HEMANTH",
+            "speaking_line_count": 3,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": true,
+          "crowd_size_estimate": 30,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 10,
+        "action_line_count": 15,
+        "dialogue_share_percent": 40.0,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "EE CASE PURTHI CHESINA RUDRA NI, NENU MANASUPURTHIGA ABHINANDISTHUNNANU."
+      },
+      {
+        "scene_number": 83,
+        "scene_heading": "INT. GEETHA'S HOUSE",
+        "screenplay_page_start": null,
+        "source_page_start": 66,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "DAY",
+        "location_name": "GEETHA'S HOUSE",
+        "characters": [
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 3,
+            "is_present": true
+          },
+          {
+            "name": "GEETHA'S FATHER",
+            "speaking_line_count": 2,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 5,
+        "action_line_count": 4,
+        "dialogue_share_percent": 55.5,
+        "language_mix": [
+          "Telugu"
+        ],
+        "evidence_excerpt": "SIR, CORRECT EY, MEE AMMAYI NAA GURINCHI CHEPPINDI ANTHA ABBADHAME."
+      },
+      {
+        "scene_number": 84,
+        "scene_heading": "EXT. RAILWAY STATION - NIGHT",
+        "screenplay_page_start": null,
+        "source_page_start": 67,
+        "length_eighths": null,
+        "interior_exterior": "EXT",
+        "time_of_day": "NIGHT",
+        "location_name": "RAILWAY STATION",
+        "characters": [
+          {
+            "name": "ARAVIND",
+            "speaking_line_count": 0,
+            "is_present": true
+          },
+          {
+            "name": "HEMANTH",
+            "speaking_line_count": 0,
+            "is_present": true
+          },
+          {
+            "name": "GEETHA",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": false,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": true,
+          "emotional_beat_description": "Characters look sad leaving their hometown.",
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 4,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "ARAVIND, HEMANTH AND GEETHA ARE LEAVING THE TOWN FOR THEIR SAFETY."
+      },
+      {
+        "scene_number": 85,
+        "scene_heading": "INT. JAIL - DAY",
+        "screenplay_page_start": null,
+        "source_page_start": 67,
+        "length_eighths": null,
+        "interior_exterior": "INT",
+        "time_of_day": "DAY",
+        "location_name": "JAIL",
+        "characters": [
+          {
+            "name": "VEERAN",
+            "speaking_line_count": 0,
+            "is_present": true
+          }
+        ],
+        "hero_present": true,
+        "elements": {
+          "song": false,
+          "fight": false,
+          "comedy_track": false,
+          "emotional_beat": false,
+          "emotional_beat_description": null,
+          "crowd": false,
+          "crowd_size_estimate": null,
+          "vfx": false,
+          "stunts": false,
+          "vehicles": false,
+          "animals": false,
+          "water": false,
+          "rain": false
+        },
+        "dialogue_line_count": 0,
+        "action_line_count": 3,
+        "dialogue_share_percent": 0.0,
+        "language_mix": [
+          "English"
+        ],
+        "evidence_excerpt": "VEERAN IS SITTING AND WRITING SOMETHING ON PAPERS."
+      }
+    ]
+  }
+}

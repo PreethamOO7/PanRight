@@ -1,0 +1,97 @@
+{
+  "script_id": "08fedaa9-f4f5-4f9e-8fae-dae814fb40c8",
+  "risk_score": 4.07,
+  "production_score": 5.93,
+  "risk_level": "Medium",
+  "estimated_production_days": {
+    "minimum": 56,
+    "maximum": 71,
+    "estimation_method": "Page-based estimate with provisional complexity buffers"
+  },
+  "production_metrics": {
+    "total_scenes": 85,
+    "unique_locations": 32,
+    "night_scenes": 55,
+    "crowd_scenes": 19,
+    "vfx_scenes": 0,
+    "stunt_scenes": 12,
+    "fight_scenes": 13,
+    "song_scenes": 1,
+    "vehicle_scenes": 30,
+    "animal_scenes": 0,
+    "water_scenes": 6,
+    "rain_scenes": 4
+  },
+  "top_cost_driver_scenes": [
+    {
+      "scene_number": 80,
+      "page": 63,
+      "severity": "High",
+      "drivers": [
+        "Night shoot",
+        "Crowd",
+        "Stunts",
+        "Fight",
+        "Water"
+      ],
+      "reason": "Requires night-shoot scheduling and lighting. Requires crowd coordination and additional logistics. Requires stunt coordination and safety planning. Requires fight choreography and coordination. Requires water-related production arrangements."
+    },
+    {
+      "scene_number": 36,
+      "page": 19,
+      "severity": "High",
+      "drivers": [
+        "Night shoot",
+        "Stunts",
+        "Fight",
+        "Water"
+      ],
+      "reason": "Requires night-shoot scheduling and lighting. Requires stunt coordination and safety planning. Requires fight choreography and coordination. Requires water-related production arrangements."
+    },
+    {
+      "scene_number": 37,
+      "page": 22,
+      "severity": "High",
+      "drivers": [
+        "Night shoot",
+        "Crowd",
+        "Rain",
+        "Vehicles"
+      ],
+      "reason": "Requires night-shoot scheduling and lighting. Requires crowd coordination and additional logistics. Requires rain effects or weather-continuity planning. Requires vehicle coordination and logistics."
+    },
+    {
+      "scene_number": 81,
+      "page": 64,
+      "severity": "High",
+      "drivers": [
+        "Night shoot",
+        "Crowd",
+        "Stunts",
+        "Fight"
+      ],
+      "reason": "Requires night-shoot scheduling and lighting. Requires crowd coordination and additional logistics. Requires stunt coordination and safety planning. Requires fight choreography and coordination."
+    },
+    {
+      "scene_number": 7,
+      "page": 4,
+      "severity": "High",
+      "drivers": [
+        "Crowd",
+        "Fight",
+        "Vehicles"
+      ],
+      "reason": "Requires crowd coordination and additional logistics. Requires fight choreography and coordination. Requires vehicle coordination and logistics."
+    }
+  ],
+  "assumptions": [
+    "One page per scene was assumed where scene length was unavailable.",
+    "Base shooting capacity: 3.0 screenplay pages per day.",
+    "Complexity buffers are provisional planning assumptions.",
+    "Location movement allowance: 0.15 days per additional unique location.",
+    "Minimum and maximum estimates apply a provisional -10% and +15% range."
+  ],
+  "run_id": "4da2a418-47ae-4ce2-9477-e4258fc4f4ae",
+  "calculation_version": "production-risk-v1",
+  "source_sha256": "b535110f3206711c8483fa0fa8f5cdd3e2f39808d7ed14bb426fb9600f413c04"
+}

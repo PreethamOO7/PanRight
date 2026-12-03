@@ -67,3 +67,19 @@ def parse_document(file_path: Path) -> str:
         return parse_pptx(file_path)
 
     raise ValueError(f"Unsupported file format: {extension}")
+
+def extract_pdf_text(file_path):
+    document = fitz.open(file_path)
+
+    pages = []
+
+    for page_number, page in enumerate(document, start=1):
+        page_text = page.get_text("text")
+
+        pages.append(
+            f"\n\n[[SOURCE_PAGE:{page_number}]]\n{page_text}"
+        )
+
+    document.close()
+
+    return "\n".join(pages)

@@ -1,0 +1,145 @@
+{
+  "overall_score": 5.95,
+  "metrics": [
+    {
+      "name": "Story & Narrative",
+      "weight": 20.0,
+      "score": 6.0,
+      "reason": "The narrative weaves together multiple threads involving local gangster Veeran, outsider Tiger, and civilians like Aravind in a confined bar setting during a festival. While the premise is intriguing, some plot points and character motivations feel convoluted.",
+      "evidence": [
+        {
+          "scene": 1,
+          "observation": "Veeran arrives at Veeran Kota and discusses maintaining peace during the upcoming festival with Chief Minister Achyutham Naidu."
+        },
+        {
+          "scene": 2,
+          "observation": "Tiger arrives in the city seeking confrontation and eventually tracks Veeran down to the bar."
+        }
+      ]
+    },
+    {
+      "name": "Character Development",
+      "weight": 15.0,
+      "score": 5.0,
+      "reason": "Characters such as Aravind display panic and growth under extreme pressure, but many others remain archetypal action figures or lack distinct internal arcs.",
+      "evidence": [
+        {
+          "scene": 9,
+          "observation": "Aravind deals with relationship stress and work pressures before spiraling into heavy drinking at the bar."
+        },
+        {
+          "scene": 41,
+          "observation": "Rudra evolves from a frustrated cop into a determined law enforcement figure willing to bend protocols to arrest Veeran."
+        }
+      ]
+    },
+    {
+      "name": "Dialogue",
+      "weight": 10.0,
+      "score": 5.0,
+      "reason": "The dialogue mixes Telugu and English effectively for regional flavor, but certain exchanges during high-stress moments feel expositional or repetitive.",
+      "evidence": [
+        {
+          "scene": 3,
+          "observation": "Achyutham Naidu and Veeran exchange tense dialogue regarding the need to prevent bloodshed during the festival."
+        },
+        {
+          "scene": 11,
+          "observation": "Aravind argues over the phone with Geetha regarding his late arrival and commitment to their relationship."
+        }
+      ]
+    },
+    {
+      "name": "Pacing",
+      "weight": 10.0,
+      "score": 6.0,
+      "reason": "The screenplay moves at a steady, escalating rhythm as the night progresses inside the bar, though constant intercutting between street scenes and interior confrontations occasionally stalls momentum.",
+      "evidence": [
+        {
+          "scene": 15,
+          "observation": "Hemanth rushes into the bar to comfort a distraught Aravind as the weather outside turns into a heavy rainstorm."
+        },
+        {
+          "scene": 26,
+          "observation": "Action beats escalate rapidly as Vijay serves drinks while plotting against Veeran and Tiger approaches the location."
+        }
+      ]
+    },
+    {
+      "name": "Emotional Impact",
+      "weight": 15.0,
+      "score": 6.0,
+      "reason": "High-stakes confrontations and mortal danger create genuine tension, though the emotional beats involving Aravind and Geetha sometimes feel melodramatic rather than grounded.",
+      "evidence": [
+        {
+          "scene": 18,
+          "observation": "Hemanth washes his face and nervously sings while trying to calm his nerves in the restroom near Veeran."
+        },
+        {
+          "scene": 48,
+          "observation": "Geetha calls Aravind in tears outside the bar, unaware of the extreme danger unfolding inside."
+        }
+      ]
+    },
+    {
+      "name": "Conflict & Stakes",
+      "weight": 10.0,
+      "score": 7.0,
+      "reason": "The stakes are clearly defined: accidental involvement in a gang war, missing guns, police pressure, and the threat of violent retribution elevate the tension significantly.",
+      "evidence": [
+        {
+          "scene": 20,
+          "observation": "Aravind and Hemanth accidentally become entangled in a violent altercation with goons and must hide Veeran's dropped gun."
+        },
+        {
+          "scene": 39,
+          "observation": "Rudra defies the Chief Minister's implicit protection of Veeran by declaring his intention to execute an arrest."
+        }
+      ]
+    },
+    {
+      "name": "Structure",
+      "weight": 10.0,
+      "score": 6.0,
+      "reason": "The narrative is structured around a single chaotic night, utilizing parallel editing between the festival procession, external chases, and interior bar conflicts.",
+      "evidence": [
+        {
+          "scene": 35,
+          "observation": "The midpoint is marked by Tiger's arrival at the bar and an explicit 'BAR INTERVAL' title card."
+        },
+        {
+          "scene": 65,
+          "observation": "The climax converges at the public procession where Veeran, Tiger, and the police finally clash in front of the public."
+        }
+      ]
+    },
+    {
+      "name": "Cinematic Potential",
+      "weight": 10.0,
+      "score": 7.0,
+      "reason": "The screenplay offers strong visual framing, moody lighting inside the wooden bar, atmospheric rain, and dynamic action choreography.",
+      "evidence": [
+        {
+          "scene": 7,
+          "observation": "Description of the wooden 'Raju Bar' with warm lighting, flickering signs, and moody shadows setting a distinct neo-noir tone."
+        },
+        {
+          "scene": 34,
+          "observation": "Visual sequence of Tiger performing shirtless pull-ups on the corridor railing while bleeding from a gunshot wound."
+        }
+      ]
+    }
+  ],
+  "strengths": [
+    "Strong atmospheric setting centered around the rustic bar and festival backdrop.",
+    "Effective use of escalating tension and accidental stakes trapping ordinary characters in criminal crossfire.",
+    "Clear visual motifs such as the chess imagery corresponding to character movements and power dynamics."
+  ],
+  "weaknesses": [
+    "Some character motivations, particularly Vijay's underlying vendetta, feel under-explained until late expositions.",
+    "Occasional structural clutter with multiple intersecting subplots involving henchmen and bystanders.",
+    "Dialogue can occasionally lean into melodrama during romantic disputes."
+  ],
+  "recommendation": "The screenplay demonstrates solid genre potential with vivid atmosphere and high-stakes tension. To strengthen the script, tighten the mid-act pacing, streamline the number of minor henchmen subplots, and clarify the personal motivations of characters like Vijay earlier in the narrative.",
+  "script_id": "08fedaa9-f4f5-4f9e-8fae-dae814fb40c8"
+}

@@ -110,6 +110,24 @@ def normalize_embeddings(embeddings):
     return embeddings / np.maximum(norms, 1e-12)
 
 
+def generate_overall_summary(script_text: str) -> str:
+    response = _gemini_client.models.generate_content(
+        model=GEMINI_MODEL,
+        contents=[
+            "Summarize the entire screenplay in story order for a question-answering "
+            "assistant. Cover the main characters, their motivations, major events, "
+            "turning points, and ending. Use only facts supported by the screenplay; "
+            "do not invent details. Keep the summary concise.",
+            script_text,
+        ],
+        config=types.GenerateContentConfig(temperature=0.2),
+    )
+    summary = (response.text or "").strip()
+    if not summary:
+        raise ValueError("Could not generate an overall screenplay summary.")
+    return summary
+
+
 def build_script_index(script_id: str, script_dir: Path):
     text_file = find_script_text_file(script_dir)
     script_text = text_file.read_text(encoding="utf-8")
@@ -122,9 +140,10 @@ def build_script_index(script_id: str, script_dir: Path):
     if not chunks:
         raise ValueError("No text chunks could be created.")
 
+    summary = generate_overall_summary(script_text)
     model = get_embedding_model()
 
-    texts = [chunk["text"] for chunk in chunks]
+    texts = [chunk["text"] for chunk in chunks] + [summary]
 
     embeddings = model.encode(
         texts,
@@ -147,6 +166,10 @@ def build_script_index(script_id: str, script_dir: Path):
         "embedding_model": EMBEDDING_MODEL,
         "chunk_count": len(chunks),
         "chunks": chunks,
+        "overall_summary": {
+            "text": summary,
+            "embedding": embeddings[-1].tolist(),
+        },
     }
 
     index_file = script_dir / "chat_index.json"
@@ -195,19 +218,37 @@ def retrieve_relevant_chunks(
         chunk = chunks[int(index)]
 
         results.append({
+            "source_type": "screenplay_chunk",
             "chunk_id": chunk["chunk_id"],
             "source_page": chunk.get("source_page"),
             "text": chunk["text"],
             "similarity": round(float(scores[index]), 4),
         })
 
+    summary = index_data.get("overall_summary")
+    if summary:
+        summary_score = np.dot(
+            np.asarray(summary["embedding"], dtype=np.float32), query_embedding
+        )
+        results.insert(0, {
+            "source_type": "overall_summary",
+            "chunk_id": "overall_summary",
+            "source_page": None,
+            "text": summary["text"],
+            "similarity": round(float(summary_score), 4),
+        })
+
     return results
 
 
 def generate_script_answer(question: str, retrieved_chunks: list):
+    def context_label(chunk):
+        if chunk.get("source_type") == "overall_summary":
+            return "Overall summary (derived from the screenplay)"
+        return f"Chunk {chunk['chunk_id']}, Source page: {chunk.get('source_page') or 'Unknown'}"
+
     context = "\n\n".join(
-        f"[Chunk {chunk['chunk_id']}, "
-        f"Source page: {chunk.get('source_page') or 'Unknown'}]\n"
+        f"[{context_label(chunk)}]\n"
         f"{chunk['text']}"
         for chunk in retrieved_chunks
     )
@@ -223,6 +264,8 @@ Rules:
 3. When possible, mention scene or source-page references.
 4. Distinguish facts from interpretation.
 5. Be clear and concise.
+6. The overall summary is derived context, not a direct quotation. Use the
+   screenplay chunks for specific details and citations when available.
 
 SCREENPLAY CONTEXT:
 {context}

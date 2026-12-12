@@ -78,6 +78,12 @@ def chat_with_script(script_id: str, request: ScriptChatRequest):
             index_file.read_text(encoding="utf-8")
         )
 
+        if not index_data.get("overall_summary"):
+            raise HTTPException(
+                status_code=409,
+                detail="Chat index has no overall summary. Rebuild the chat index.",
+            )
+
         # Prevent using an index created from an older script version.
         text_file = find_script_text_file(script_dir)
         current_text = text_file.read_text(encoding="utf-8")
@@ -104,6 +110,7 @@ def chat_with_script(script_id: str, request: ScriptChatRequest):
         sources = [
             {
                 "chunk_id": chunk["chunk_id"],
+                "source_type": chunk["source_type"],
                 "source_page": chunk["source_page"],
                 "similarity": chunk["similarity"],
                 "excerpt": chunk["text"][:300],

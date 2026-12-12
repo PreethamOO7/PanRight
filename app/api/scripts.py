@@ -160,3 +160,66 @@ def analyze_uploaded_script(script_id: UUID):
             status_code=500,
             detail=f"Script analysis failed: {str(e)}"
         )
+
+
+
+from pathlib import Path
+from uuid import UUID
+
+from fastapi import HTTPException
+
+FILES_DIR = Path("files")
+
+
+@router.get("/{script_id}/content")
+def get_script_content(script_id: str):
+
+    # Validate UUID
+    try:
+        UUID(script_id)
+    except ValueError:
+        raise HTTPException(
+            status_code=400,
+            detail="Invalid script ID"
+        )
+
+    script_dir = FILES_DIR / script_id
+
+    if not script_dir.is_dir():
+        raise HTTPException(
+            status_code=404,
+            detail="Script not found"
+        )
+
+    # Find parsed text file
+    txt_files = list(script_dir.glob("*.txt"))
+
+    if not txt_files:
+        raise HTTPException(
+            status_code=404,
+            detail="Parsed script content not found"
+        )
+
+    if len(txt_files) > 1:
+        raise HTTPException(
+            status_code=500,
+            detail="Multiple parsed text files found"
+        )
+
+    parsed_file = txt_files[0]
+
+    try:
+        content = parsed_file.read_text(encoding="utf-8")
+    except OSError:
+        raise HTTPException(
+            status_code=500,
+            detail="Unable to read parsed script"
+        )
+
+    return {
+        "script_id": script_id,
+        "filename": parsed_file.name,
+        "content": content,
+        "character_count": len(content),
+        "status": "success"
+    }

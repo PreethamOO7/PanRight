@@ -4,7 +4,8 @@ import json
 from google import genai
 from google.genai import types
 
-from app.config import GEMINI_API_KEY, GEMINI_MODEL
+from app.config import GEMINI_API_KEY
+from app.services.gemini_fallback import generate_content
 from app.schemas.evaluation import ScriptEvaluation
 
 
@@ -48,8 +49,8 @@ def evaluate_script(script_text: str):
     {script_text}
     """
 
-    response = client.models.generate_content(
-        model=GEMINI_MODEL,
+    response, _ = generate_content(
+        client,
         contents=prompt,
         config=types.GenerateContentConfig(
             response_mime_type="application/json",

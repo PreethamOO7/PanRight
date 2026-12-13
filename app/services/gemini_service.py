@@ -2,7 +2,8 @@
 from google import genai
 from google.genai import types
 
-from app.config import GEMINI_API_KEY, GEMINI_MODEL
+from app.config import GEMINI_API_KEY
+from app.services.gemini_fallback import generate_content
 from app.schemas.analysis import ScriptAnalysis
 
 
@@ -32,8 +33,8 @@ Instructions:
 
 def analyze_script(script_text: str) -> ScriptAnalysis:
 
-    response = client.models.generate_content(
-        model=GEMINI_MODEL,
+    response, _ = generate_content(
+        client,
         contents=[
             SYSTEM_PROMPT,
             f"Analyze the following screenplay:\n\n{script_text}"

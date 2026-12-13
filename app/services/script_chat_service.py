@@ -10,7 +10,8 @@ from sentence_transformers import SentenceTransformer
 from google import genai
 from google.genai import types
 
-from app.config import GEMINI_API_KEY, GEMINI_MODEL
+from app.config import GEMINI_API_KEY
+from app.services.gemini_fallback import generate_content
 
 
 EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
@@ -111,8 +112,8 @@ def normalize_embeddings(embeddings):
 
 
 def generate_overall_summary(script_text: str) -> str:
-    response = _gemini_client.models.generate_content(
-        model=GEMINI_MODEL,
+    response, _ = generate_content(
+        _gemini_client,
         contents=[
             "Summarize the entire screenplay in story order for a question-answering "
             "assistant. Cover the main characters, their motivations, major events, "
@@ -274,8 +275,8 @@ USER QUESTION:
 {question}
 """
 
-    response = _gemini_client.models.generate_content(
-        model=GEMINI_MODEL,
+    response, _ = generate_content(
+        _gemini_client,
         contents=prompt,
         config=types.GenerateContentConfig(
             temperature=0.2,

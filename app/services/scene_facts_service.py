@@ -4,8 +4,9 @@ from datetime import datetime, timezone
 from google import genai
 from google.genai import types
 
-from app.config import GEMINI_API_KEY, GEMINI_MODEL
+from app.config import GEMINI_API_KEY
 from app.schemas.scene_facts import SceneFactsExtraction, SceneFact
+from app.services.gemini_fallback import generate_content
 
 
 client = genai.Client(api_key=GEMINI_API_KEY)
@@ -89,12 +90,12 @@ def validate_scene_facts(result: SceneFactsExtraction) -> None:
                 )
 
 
-def extract_scene_facts(script_text: str) -> SceneFactsExtraction:
+def extract_scene_facts(script_text: str) -> tuple[SceneFactsExtraction, str]:
     if not script_text or not script_text.strip():
         raise ValueError("Parsed screenplay text is empty.")
 
-    response = client.models.generate_content(
-        model=GEMINI_MODEL,
+    response, model_used = generate_content(
+        client,
         contents=[
             SCENE_FACTS_PROMPT,
             "Extract scene facts from this screenplay:\n\n" + script_text,
@@ -113,7 +114,7 @@ def extract_scene_facts(script_text: str) -> SceneFactsExtraction:
 
     validate_scene_facts(result)
 
-    return result
+    return result, model_used
 
 
 def calculate_sha256(content: str) -> str:

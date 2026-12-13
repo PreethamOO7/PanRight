@@ -3,7 +3,6 @@ from pathlib import Path
 
 from fastapi import APIRouter, HTTPException
 
-from app.config import GEMINI_MODEL
 from app.schemas.scene_facts import SceneFactsDocument
 from app.services.scene_facts_service import (
     extract_scene_facts,
@@ -44,13 +43,13 @@ def extract_script_scene_facts(script_id: str):
     try:
         script_text = parsed_file.read_text(encoding="utf-8")
 
-        extraction = extract_scene_facts(script_text)
+        extraction, model_used = extract_scene_facts(script_text)
 
         document = SceneFactsDocument(
             script_id=script_id,
             source_file=parsed_file.name,
             source_sha256=calculate_sha256(script_text),
-            model=GEMINI_MODEL,
+            model=model_used,
             prompt_version=PROMPT_VERSION,
             temperature=0,
             created_at=get_extraction_timestamp(),

@@ -2,6 +2,11 @@
 
 Extract the text from PDF/DOCX.
 
+Set `GEMINI_MODEL2` in `.env` to an alternate Gemini model to retry requests
+when the primary `GEMINI_MODEL` returns HTTP 429 (quota/rate limit) or 503
+(service unavailable). Without a configured fallback, the original error is
+returned. Other errors are not retried with the alternate model.
+
 
 2. Detect scenes
 
